@@ -110,10 +110,6 @@ VITE_API_URL=http://localhost:5000/api
 
 ## 📸 Screenshots
 
-### Home Page
-
-![Home Page](screenshots/home_page.png)
-
 ### Login
 
 ![SignUp](screenshots/Sign_Up.png)
