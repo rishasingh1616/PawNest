@@ -6,74 +6,134 @@ treats, toys and grooming products (inspired by Woofly / Pink Paws).
 
 Built with the **MERN** stack: MongoDB, Express, React (Vite + Tailwind), Node.
 
-## Who uses it
 
-- **Pet owners** — register pets, browse & book groomers, track session status, shop treats
-- **Groomers** — list services, set weekly availability, manage bookings through their stages
-- **Vendors** — list treats/products, fulfil orders
-- **Admin** — verify groomers & vendors, view platform stats, activate/deactivate accounts
 
-## Project structure
+## 🌐 Live Demo
+
+**Frontend:** https://paw-nest-nine.vercel.app
+
+**Backend API:** https://pawnest-sbb8.onrender.com
+
+## 📂 GitHub Repository
+
+https://github.com/rishasingh1616/PawNest
+
+---
+
+## 🚀 Tech Stack
+
+- React.js (Vite)
+- Tailwind CSS
+- Node.js
+- Express.js
+- MongoDB Atlas
+- JWT Authentication
+- Cloudinary
+- Axios
+- Render (Backend Deployment)
+- Vercel (Frontend Deployment)
+
+---
+
+## ✨ Features
+
+### 👤 Pet Owners
+- Register & Login
+- Manage Pets
+- Browse Groomers
+- Book Grooming Sessions
+- Track Booking Status
+- Shop Pet Products
+- Cart & Order History
+
+### ✂️ Groomers
+- Manage Services
+- View Bookings
+- Update Booking Status
+
+### 🛍️ Vendors
+- Add Products
+- Upload Product Images (Cloudinary)
+- Manage Orders
+
+### 👨‍💼 Admin
+- Manage Users
+- Verify Groomers & Vendors
+- View Platform Dashboard
+
+---
+
+## 📁 Project Structure
 
 ```
-snoutique/
-├── backend/     Express + MongoDB API
-└── frontend/    React (Vite) + Tailwind client
+PawNest/
+├── backend/
+└── frontend/
 ```
 
-## Getting started
+---
 
-### 1. Backend
+## ⚙️ Run Locally
+
+### Backend
 
 ```bash
 cd backend
-cp .env.example .env      # then fill in MONGO_URI and JWT_SECRET
 npm install
-npm run seed               # optional: creates demo admin/groomer/vendor accounts
-npm run dev                 # starts on http://localhost:5000
+npm run dev
 ```
 
-You'll need a MongoDB instance — either local (`mongodb://127.0.0.1:27017/snoutique`)
-or a free [MongoDB Atlas](https://www.mongodb.com/atlas) cluster.
-
-Demo accounts created by `npm run seed` (password for all: `password123`):
-- `admin@snoutique-demo.com` — admin
-- `riya@snoutique-demo.com` — verified groomer with 2 sample services
-- `vendor@snoutique-demo.com` — verified vendor with 3 sample treats
-
-### 2. Frontend
+### Frontend
 
 ```bash
 cd frontend
 npm install
-npm run dev                 # starts on http://localhost:5173
+npm run dev
 ```
 
-If your API runs somewhere other than `http://localhost:5000/api`, create a
-`.env` file in `frontend/` with:
+Create a `.env` file inside the frontend folder:
 
+```env
+VITE_API_URL=http://localhost:5000/api
 ```
-VITE_API_URL=http://your-api-host/api
-```
 
-## Core flows implemented
+---
 
-- JWT auth with 4 roles (owner, groomer, vendor, admin); groomers/vendors need
-  admin verification before they appear publicly
-- Pet profiles (species, breed, temperament, medical notes)
-- Groomer search, public profile + service list, availability-aware booking form
-- Booking lifecycle: `pending → confirmed → in-progress → completed` (or `cancelled`),
-  visualised with a paw-print stepper
-- Reviews & ratings on completed bookings, rolled up into the groomer's average
-- Treats/products shop with categories, cart, checkout and order tracking
-- Vendor order fulfilment (`placed → shipped → delivered`)
-- Admin dashboard with platform stats and user verification/deactivation
+## ☁️ Deployment
 
-## Extending it
+- Frontend → Vercel
+- Backend → Render
+- Database → MongoDB Atlas
+- Image Storage → Cloudinary
 
-Natural next steps if you want to keep building:
-- Payments (Razorpay/Stripe) instead of cash-on-delivery
-- Image uploads for pets, groomer/vendor profiles and products (e.g. Cloudinary)
-- Real-time booking status updates (Socket.io)
-- Geolocation-based groomer search instead of pincode matching
-- Email/SMS notifications on booking status changes
+---
+
+## 📸 Screenshots
+
+### Home Page
+
+![Home Page](screenshots/home_page.png)
+
+### Login
+
+![SignUp](screenshots/Sign_Up.png)
+
+### User Dashboard
+
+![Owner Dashboard](screenshots/Owner_Dashboard.png)
+
+### Shop
+
+![Shop](screenshots/Shop.png)
+
+### Vendor Dashboard
+
+![Vendor Dashboard](screenshots/Vendor_Dashboard.png)
+
+## 👩‍💻 Author
+
+**Risha Singh**
+
+GitHub: https://github.com/rishasingh1616
+
+LinkedIn:https://www.linkedin.com/in/risha-singh-a32b4735a/
